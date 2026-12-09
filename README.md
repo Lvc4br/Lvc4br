@@ -4,19 +4,21 @@
 
 # Luca Toniolo
 
-**Software Development · Creative Technology · 3D**
+**Software Development · Technical Art · Computação Gráfica 3D**
 
-Estudante de Técnico em Desenvolvimento de Sistemas na Etec de Itaquera. Desenvolvo aplicações, ferramentas e experiências digitais, unindo engenharia de software, automação, interfaces e criação 3D.
+Estudante de Técnico em Desenvolvimento de Sistemas na Etec de Itaquera. Desenvolvo aplicações, ferramentas e experiências digitais, conectando engenharia de software, automação, interfaces, computação gráfica e Technical Art.
 
-Tenho interesse em oportunidades de estágio e início de carreira em **Desenvolvimento de Software, Engenharia de Software e TI**. Gosto de transformar ideias em projetos concretos, com atenção à arquitetura, qualidade, usabilidade e documentação.
+Tenho interesse em oportunidades de estágio e início de carreira em **Desenvolvimento de Software, Computação Gráfica 3D, Technical Art e Creative Technology**. Gosto de transformar ideias em projetos concretos, com atenção à arquitetura, qualidade, usabilidade e documentação.
 
-<sub>Systems Development student focused on software engineering, automation, web technologies and creative 3D workflows.</sub>
+<sub>Systems Development student connecting software engineering, automation, computer graphics, technical art and creative 3D workflows.</sub>
 
 **São Paulo, SP, Brasil** · Técnico em Desenvolvimento de Sistemas — Etec de Itaquera
 
 [![Portfólio](https://img.shields.io/badge/PORTFOLIO-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://luca-toniolo.vercel.app/)
 [![LinkedIn](https://img.shields.io/badge/LINKEDIN-161B22?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/luca-toniolo)
 [![ArtStation](https://img.shields.io/badge/ARTSTATION-161B22?style=for-the-badge&logo=artstation&logoColor=white)](https://www.artstation.com/lvc4br)
+[![Behance](https://img.shields.io/badge/BEHANCE-161B22?style=for-the-badge&logo=behance&logoColor=white)](https://www.behance.net/Toniolo_Luca)
+[![The Rookies](https://img.shields.io/badge/THE_ROOKIES-161B22?style=for-the-badge&logoColor=white)](https://therookies.co/u/Lvc4br)
 
 </div>
 
@@ -28,9 +30,9 @@ Minha trajetória combina três áreas que se complementam:
 
 - **Desenvolvimento de software:** aplicações web, APIs, ferramentas, integração entre serviços e automação.
 - **Engenharia e qualidade:** arquitetura modular, documentação técnica, testes automatizados, integração contínua e atenção à segurança e manutenção.
-- **Tecnologia criativa e 3D:** Blender, modelagem, visualização, materiais, iluminação, renderização e scripts para otimizar fluxos de trabalho.
+- **Computação gráfica e Technical Art:** Blender, modelagem, visualização, materiais, iluminação, renderização, animação e scripts para otimizar pipelines e fluxos de trabalho.
 
-Procuro construir soluções úteis e apresentar cada projeto com transparência sobre seu escopo e estágio de desenvolvimento. Valorizo código legível, decisões técnicas justificadas, testes reproduzíveis e aprendizado contínuo.
+Procuro construir soluções úteis e apresentar cada projeto com transparência sobre seu escopo e estágio de desenvolvimento. Valorizo código legível, decisões técnicas justificadas, testes reproduzíveis e aprendizado contínuo. No longo prazo, quero aproximar computação gráfica, programação e visualização 3D de aplicações em arquitetura e engenharia civil.
 
 ## Portfólio
 
