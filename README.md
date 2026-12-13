@@ -146,7 +146,8 @@ Também participo da **[Lab-Tecnico-Etec](https://github.com/Lab-Tecnico-Etec)**
 
 ## Contato
 
-- [Portfólio — 3D × Code](https://luca-toniolo.vercel.app/)
+- [Portfólio — 3D × Code (domínio principal)](https://luca-toniolo.vercel.app/)
+- [Versão atualizada — GitHub Pages](https://lvc4br.github.io/LV_Portfolio/) — publicação alternativa enquanto o Vercel aguarda a liberação do limite diário de deploy.
 - [LinkedIn](https://linkedin.com/in/luca-toniolo)
 - [ArtStation](https://www.artstation.com/lvc4br)
 - [Behance](https://www.behance.net/Toniolo_Luca)
