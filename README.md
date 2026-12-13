@@ -103,10 +103,12 @@ Plataforma open source de colaboração em código em estágio pre-alpha. Protoc
 | [Projetos PW — ETEC](https://github.com/Lvc4br/Projetos-PW-ETEC) | Atividades acadêmicas e colaborativas de Programação Web. |
 | [ETEC — Desenvolvimento de Sistemas](https://github.com/Lvc4br/ETEC-Desenvolvimento-de-Sistemas) | Exercícios e estudos da formação técnica. |
 | [MicroSoftLearn](https://github.com/Lvc4br/MicroSoftLearn) | Estudos de C# e aplicações de console .NET. |
-| [NSA 2.0](https://github.com/Lvc4br/NSA-teste) | Protótipo de interface de portal acadêmico com dados simulados. |
+| [NSA 2.0](https://github.com/Lvc4br/NSA-teste) | Protótipo React/Vite com dados simulados; sem autenticação real ou backend acadêmico. |
+| [Portal CPS Web](https://github.com/Lab-Tecnico-Etec/Portal-CPS-Web) | Protótipo acadêmico independente com frontend React/Vite e API FastAPI; conteúdo demonstrativo e somente leitura. |
+| [Proposta de TCC — NSA 2.0 + Portal CPS](https://github.com/Lab-Tecnico-Etec/lab-central/tree/main/projetos/tcc-etec) | Tema definido pela equipe; aprovação formal, orientação e escopo final ainda pendentes. |
 | [GED — Gerenciador de Engenharia e Documentos](https://github.com/Lvc4br/Gerenciador-de-dados) | Especificação de aplicativo desktop local-first; executável ainda não implementado. |
 | [Diagnostics](https://github.com/Lvc4br/Diagnostics) | Arquitetura conceitual de observabilidade; Runtime/Supervisor/Manager ainda não implementados. |
-| [Estufa Inteligente](https://github.com/Lab-Tecnico-Etec/Estufa-Inteligente) | Protótipo educacional colaborativo de monitoramento e irrigação com Arduino UNO. |
+| [Estufa Inteligente](https://github.com/Lab-Tecnico-Etec/Estufa-Inteligente) | Protótipo educacional colaborativo concluído segundo o catálogo da equipe; documentação técnica em consolidação. |
 | [Aprendizado Escolar 2025](https://github.com/Lvc4br/Aprendizado-Escolar-2025) | Projeto acadêmico de interface web estática. |
 
 ### Organização acadêmica
@@ -115,6 +117,8 @@ Também participo da **[Lab-Tecnico-Etec](https://github.com/Lab-Tecnico-Etec)**
 
 - **Organização:** [github.com/Lab-Tecnico-Etec](https://github.com/Lab-Tecnico-Etec)
 - **Repositório central:** [lab-central](https://github.com/Lab-Tecnico-Etec/lab-central)
+- **Portal CPS Web:** [repositório do protótipo](https://github.com/Lab-Tecnico-Etec/Portal-CPS-Web)
+- **Proposta de TCC:** [NSA 2.0 + Portal CPS](https://github.com/Lab-Tecnico-Etec/lab-central/tree/main/projetos/tcc-etec)
 
 ---
 
