@@ -36,12 +36,12 @@ Procuro construir soluções úteis e apresentar cada projeto com transparência
 
 ### [Luca Toniolo — 3D × Code](https://lvc4br.github.io/LV_Portfolio/)
 
-Meu portfólio reúne projetos selecionados de **Software Development** e **Creative Technology**, conectando programação, design, experiências web e produção 3D. A publicação no GitHub Pages está em configuração; enquanto isso, consulte o repositório para acompanhar o projeto.
+Meu portfólio reúne projetos selecionados de **Software Development** e **Creative Technology**, conectando programação, design, experiências web e produção 3D. A publicação principal está no Vercel: [luca-toniolo.vercel.app](https://luca-toniolo.vercel.app/). O GitHub Pages é uma publicação alternativa/legada.
 
 - **Stack:** React 19, Vite 8, JavaScript e CSS.
 - **Experiência:** navegação por rotas, páginas de projetos, galerias 3D e de código, temas e componentes reutilizáveis.
 - **Engenharia:** catálogo orientado a dados, testes automatizados, ESLint, build e GitHub Actions.
-- **Publicação:** GitHub Pages; arquitetura preparada para futura hospedagem principal na Oracle Cloud.
+- **Publicação oficial:** Vercel — [luca-toniolo.vercel.app](https://luca-toniolo.vercel.app/). GitHub Pages permanece como alternativa/legado.
 - **Repositório:** [Lvc4br/LV_Portfolio](https://github.com/Lvc4br/LV_Portfolio).
 
 ---
@@ -84,6 +84,14 @@ Biblioteca web para consultar, editar e executar cópias de exercícios Java.
 - **Limites:** execução depende de serviço externo; não há terminal interativo nem persistência de submissões.
 - **CI:** [![CI](https://github.com/Lvc4br/Java-Lab/actions/workflows/ci.yml/badge.svg)](https://github.com/Lvc4br/Java-Lab/actions/workflows/ci.yml)
 
+### 05 · [Engineering Platform](https://github.com/Lvc4br/engineering-platform)
+
+Plataforma independente para engenharia, CAD e criação digital. M3 aceito; M4/M5 em implementação. Hardening e integrações operacionais permanecem pendentes.
+
+### 06 · [Collaboration Platform](https://github.com/Lvc4br/collaboration-platform)
+
+Plataforma open source de colaboração em código em estágio pre-alpha. Protocolo e sessões implementados; persistência PostgreSQL, WebSocket e sincronização em tempo real ainda pendentes.
+
 ---
 
 ## Outros projetos e estudos
@@ -96,6 +104,9 @@ Biblioteca web para consultar, editar e executar cópias de exercícios Java.
 | [ETEC — Desenvolvimento de Sistemas](https://github.com/Lvc4br/ETEC-Desenvolvimento-de-Sistemas) | Exercícios e estudos da formação técnica. |
 | [MicroSoftLearn](https://github.com/Lvc4br/MicroSoftLearn) | Estudos de C# e aplicações de console .NET. |
 | [NSA 2.0](https://github.com/Lvc4br/NSA-teste) | Protótipo de interface de portal acadêmico com dados simulados. |
+| [GED — Gerenciador de Engenharia e Documentos](https://github.com/Lvc4br/Gerenciador-de-dados) | Especificação de aplicativo desktop local-first; executável ainda não implementado. |
+| [Diagnostics](https://github.com/Lvc4br/Diagnostics) | Arquitetura conceitual de observabilidade; Runtime/Supervisor/Manager ainda não implementados. |
+| [Estufa Inteligente](https://github.com/Lab-Tecnico-Etec/Estufa-Inteligente) | Protótipo educacional colaborativo de monitoramento e irrigação com Arduino UNO. |
 | [Aprendizado Escolar 2025](https://github.com/Lvc4br/Aprendizado-Escolar-2025) | Projeto acadêmico de interface web estática. |
 
 ### Organização acadêmica
@@ -131,7 +142,7 @@ Também participo da **[Lab-Tecnico-Etec](https://github.com/Lab-Tecnico-Etec)**
 
 ## Contato
 
-- [Portfólio — 3D × Code](https://lvc4br.github.io/LV_Portfolio/)
+- [Portfólio — 3D × Code](https://luca-toniolo.vercel.app/)
 - [LinkedIn](https://linkedin.com/in/luca-toniolo)
 - [ArtStation](https://www.artstation.com/lvc4br)
 - [Behance](https://www.behance.net/Toniolo_Luca)
